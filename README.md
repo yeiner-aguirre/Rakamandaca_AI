@@ -66,7 +66,7 @@ Rakamandaca_AI/
 
 ### Paso 1: Clonar el repositorio
 ```bash
-git clone https://github.com/TU_USUARIO/Rakamandaca_AI.git
+git clone https://github.com/yeiner-aguirre/Rakamandaca_AI.git
 cd Rakamandaca_AI
 ```
 
@@ -128,11 +128,6 @@ Ir a `http://localhost:5173/` en el navegador.
 La interfaz tiene 2 modulos:
 - **Cotizador de Precios:** Ingrese las variables del proyecto y obtenga el precio sugerido por la IA.
 - **Predictor de Sobrecostos:** Ingrese los indicadores de seguimiento y obtenga el nivel de riesgo.
-
-## Video de Presentacion
-
-El video de presentacion del proyecto esta disponible en:  
-**[Enlace al video](PEGAR_ENLACE_AQUI)**
 
 ## Consideraciones Eticas
 
