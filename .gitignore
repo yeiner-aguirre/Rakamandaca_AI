@@ -1,0 +1,21 @@
+# Dependencias del proyecto
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Datos procesados (se regeneran con los scripts)
+notebooks/processed_data/
+notebooks/processed_data_m2/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
